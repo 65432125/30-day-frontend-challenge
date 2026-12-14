@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esther's Tech School Application Form</title>
+</head>
+<body>
+    <h1> Esther's Tech School Application Form </h1>
+    <form action="#" method="post">
+        <!-- Section 1: Enter your Personal Information -->
+        <fieldset>
+        <legend><strong> Student Details </strong></legend>
+        <p><label for="name"> Full Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Firstname Lastname"></p>
+        <p><label for="email"> Email:</label>
+        <input type="email" id="email" name="email" required placeholder="johndoe@example.com"></p>
+        <p> <label for ="password"> Password:</label>
+        <input type="password" id="password" name="password" required placeholder="Enter your password" maxlength="8"></p>
+        </fieldset>
+        
+        <!--Section 2:Basic Information -->
+        <fieldset>
+        <legend> <strong>Basic Information </strong></legend>
+        <p> <label for="dob"> Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required></p>
+        <p> Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        </fieldset>
+
+        <!--Section 3: Course and Interests -->
+        <fieldset>
+        <legend> <strong> Course and Interests </strong></legend>
+        <p> <label for="course"> Course:</label>
+        <select id="course" name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">Javascript</option>
+        </select>
+        </p>
+        <p> Interests:</p>
+        <input type="checkbox" id="Product Design" name="interests" value="product-design">
+        <label for="Product Design">Product Design</label>
+        <input type="checkbox" id="Cybersecurity" name="interests" value="cybersecurity">
+        <label for="Cybersecurity">Cybersecurity</label>
+        <input type="checkbox" id="Python" name="interests" value="python">
+        <label for="Python">Python</label>
+        <input type="checkbox" id="Data Analysis" name="interests" value="data-analysis">
+        <label for="Data Analysis">Data Analysis</label>
+        <input type="checkbox" id="AI Automation" name="interests" value="ai-automation">
+        <label for="AI Automation">AI Automation</label>
+        <p> <label for="message"> Message:</label>
+        <textarea id="message" name="message" placeholder="Enter your message here..."></textarea>
+        </p>
+        </fieldset>
+        <p><button type="submit">Submit</button><button type="reset">Reset</button></p>
+    </form>
+</body>
+</html>

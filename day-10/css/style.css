@@ -1,0 +1,7 @@
+body{background-color:#f4f7fb(255, 255, 255);}
+.card{background-color:rgb(225, 254, 228); padding: 10px; border-radisu:10px}
+#main-title{text-transform:uppercase;}
+h1, h2, h3, h4, h5, h6 {color:#00471d}
+nav a {color:rgb(254, 255, 254); text-decoration:none; margin-right:10px}
+footer {background-color: #00471d; padding: 20px;}
+footer p{color:white}

@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+header{
+    background: #4CAF50;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #0b2a6b;
+    text-align: center;
+}
+
+.navbar a{
+    color: #dff8ea;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+section{
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    min-height: 200px;
+    border-radius: 10px;
+}
+
+.practice-box{
+    position: relative;
+    top: 15px;
+    left: 20px;
+    background-color: #d1e7dd;
+    padding: 20px;
+    width: 200px;
+}
+
+.card{
+    position: relative;
+}
+
+.badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.overlap-container{
+    position: relative;
+    height: 150px;
+}
+
+.overlap-box{
+    position: absolute;
+    padding: 30px;
+    color: white;
+}
+
+.box1{
+    top: 10px;
+    left: 20px;
+    background-color: #0b2a6b;
+    z-index: 1;
+}
+
+.box2{
+    top: 40px;
+    left: 100px;
+    background-color: #c0392b;
+    z-index: 2;
+}
+
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color:#161616;
+    color: rgb(25, 25, 25);
+}
+
+footer{
+    background-color:#00471d;
+    color: white;
+    text-align:center;
+    padding: 20px;
+}

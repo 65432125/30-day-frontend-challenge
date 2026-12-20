@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Nav Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top">
+        <h1>CV Nav Bar</h1>
+        <p> You can navigate through different sections of my CV using this navigation bar.</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="#top">Home</a>
+        <a href="#about">About-Relative</a>
+        <a href="#skills">Skills-Absolute</a>
+        <a href="#projects">Projects-Fixed</a>
+        <a href="#top" class="back-to-top">↑</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Hello There!</h2>
+            <p>Welcome to my CV navigation bar.</p>
+        </section>
+
+        <section id="relative">
+            <h2>About Me</h2>
+            <p>This section is about me. </p>
+            <div class="practice-box">
+                Relative Box
+            </div>
+        </section>
+
+        <section id="absolute">
+            <h2>Skills</h2>
+            <p>This section is about my skills. </p>
+            <div class="card">
+                <span class="badge">Skills</span>
+                <h3>My Skills</h3>
+                <p>You can see my skills here. </p>
+            </div>
+        </section>
+
+        <section id="fixed">
+            <h2>Projects</h2>
+            <p>This section is about my projects. </p>
+        </section>
+
+        <section>
+            <h2>Sticky Nav</h2>
+            <p> Scroll down to see all items.</p>
+        </section>
+
+        <section>
+            <h2>Z-Index</h2>
+            <p>See boxes.</p>
+            <div class="overlap-container">
+                <div class="overlap-box box1">Box 1</div>
+                <div class="overlap-box box2">Box 2</div>
+            </div>  
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 My CV. All rights reserved.</p>
+        </footer>
+
+</body>
+</html>

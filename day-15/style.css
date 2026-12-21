@@ -1,0 +1,107 @@
+/*Page styling*/
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background-color: bisque;
+    color: #333
+}
+
+/*Nav Bar*/
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(3, 128, 128);
+    color: white;
+    padding: 15px 30px;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+}
+
+/*Hero section*/
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: aliceblue;
+}
+
+/*Flexbox Color Practice*/
+.flex-practice{
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.practice-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 15px;
+    min-height: 180px;
+    padding: 20px;
+    background-color: white;
+}
+
+.practice-box{
+    flex: 1;
+    width: 100px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.practice-box-one {
+    background-color: rgb(232, 23, 8);
+}
+
+.practice-box-two {
+    background-color: rgb(78, 99, 1);
+}
+
+.practice-box-three {
+    background-color: rgb(112, 6, 78);
+}
+
+.practice-box-four {
+    background-color: rgb(6, 22, 168);
+}
+
+/*Services section*/
+#services{
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.services{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card{
+    flex: 1 1 250px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

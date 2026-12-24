@@ -1,0 +1,147 @@
+/*Variables*/
+
+:root {
+    --primary: ##1758b7;
+    --accent: #ffd52e;
+    --text: #1a1a1a;
+    --bg: #fdf4e8;
+    --card-bg: #ffffff;
+    --nav-link: #001060;
+    --active-text: rgb(9, 104, 104);
+    --border: #1a1a1a;
+
+    --font-main: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+/*General page styling*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+
+/*Navbar*/
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--primary);
+    text-align: center;
+}
+
+.navbar a {
+    color: var(--nav-link);
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--accent);
+}
+
+.navbar a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.navbar a:active {
+    color: var(--active-text);
+    background-color: var(--card-bg);
+}
+
+
+/*Back=to-top*/
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--card-bg);
+    color: var(--text);
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: var(--card-bg);
+    color: var(--text);
+    transform: translateY(-2px);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.back-to-top:active {
+    color: var(--active-text);
+    background-color: var(--bg);
+}
+
+
+/*Card Styling*/
+
+#about-me,
+#my-projects,
+#skills,
+#goals,
+#work-experience,
+.cv-gallery {
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 8px rgba(156, 156, 156, 0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#about-me:hover,
+#my-projects:hover,
+#skills:hover,
+#goals:hover,
+#work-experience:hover,
+.cv-gallery:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(112, 112, 112, 0.15);
+}
+
+
+/*CV Photo Gallery*/
+
+.cv-gallery {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cv-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.cv-gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/*Education Page*/
+
+table,
+th,
+td {
+    border: 1px solid var(--border);
+    border-collapse: collapse;
+    padding: 10px;
+}

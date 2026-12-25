@@ -1,4 +1,4 @@
-name: Deploy Day 18 Website
+name: Deploy Day 18 and Day 19 Websites
 
 on:
   push:
@@ -27,10 +27,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Upload day 18 website
+      - name: Prepare website files
+        run: |
+          mkdir public
+          cp -r day-18 public/day-18
+          cp -r day-19 public/day-19
+
+      - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./day-18
+          path: ./public
 
       - name: Deploy to GitHub Pages
         id: deployment

@@ -41,3 +41,9 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+        run: |
+  mkdir public
+  cp index.html public/index.html
+  cp -r day-18 public/day-18
+  cp -r day-19 public/day-19

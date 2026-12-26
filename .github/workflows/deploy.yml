@@ -1,4 +1,4 @@
-name: Deploy Day 18 and Day 19 Websites
+name: Deploy Day 18, Day 19 and Day 20 Websites
 
 on:
   push:
@@ -30,8 +30,10 @@ jobs:
       - name: Prepare website files
         run: |
           mkdir public
+          cp index.html public/index.html
           cp -r day-18 public/day-18
           cp -r day-19 public/day-19
+          cp -r day-20 public/day-20
 
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
@@ -41,9 +43,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-        run: |
-  mkdir public
-  cp index.html public/index.html
-  cp -r day-18 public/day-18
-  cp -r day-19 public/day-19

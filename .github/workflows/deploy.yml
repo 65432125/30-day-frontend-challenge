@@ -1,4 +1,4 @@
-name: Deploy Day 18, Day 19, Day 20, and Day 21 Websites
+name: Deploy All Frontend Challenge Projects
 
 on:
   push:
@@ -29,8 +29,24 @@ jobs:
 
       - name: Prepare website files
         run: |
-          mkdir public
+          mkdir -p public
           cp index.html public/index.html
+
+          cp -r day-01 public/day-01
+          cp -r day-02 public/day-02
+          cp -r day-03 public/day-03
+          cp -r day-04 public/day-04
+          cp -r day-05 public/day-05
+          cp -r day-06 public/day-06
+          cp -r day-07 public/day-07
+          cp -r Day-09CVWebsite public/Day-09CVWebsite
+          cp -r day-10 public/day-10
+          cp -r day-12 public/day-12
+          cp -r Day-13 public/Day-13
+          cp -r Day-14 public/Day-14
+          cp -r day-15 public/day-15
+          cp -r day-16 public/day-16
+          cp -r day-17 public/day-17
           cp -r day-18 public/day-18
           cp -r day-19 public/day-19
           cp -r day-20 public/day-20

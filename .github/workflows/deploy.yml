@@ -54,6 +54,8 @@ jobs:
           cp -r day-22 public/day-22
           cp -r day-23 public/day-23
           cp -r day-24 public/day-24
+          cp -r day-25 public/day-25
+          
 
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3

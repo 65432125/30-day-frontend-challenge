@@ -55,6 +55,7 @@ jobs:
           cp -r day-23 public/day-23
           cp -r day-24 public/day-24
           cp -r day-25 public/day-25
+          cp -r day-26 public/day-26
           
 
       - name: Upload website files
